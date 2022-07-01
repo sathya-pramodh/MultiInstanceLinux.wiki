@@ -66,6 +66,10 @@ sudo dnf install wmctrl xdotool
 ### For Arch/Arch-based distributions
 #### Download [yay](https://github.com/Jguer/yay)
 - yay is an AUR helper program for Arch Linux based distributions.
+- If you are starting out on a fresh installation do this command first to install git and other development tools
+```
+sudo pacman -S base-devel
+```
 - Install it with these commands.
 ```
 git clone https://aur.archlinux.org/yay
