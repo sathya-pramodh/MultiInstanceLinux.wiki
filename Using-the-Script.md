@@ -14,6 +14,7 @@ sudo multiinstancelinux
 - This config file can be edited to change some functionality. This will be discussed later.
 
 # Launch the macro post-configuration
+- Make sure to follow the instructions in the `Configuration` wiki page.
 - Make sure to follow the instructions listed in the `Before starting the macro` section of this same wiki page.
 ## If using OBS
 ### If using OBS on fullscreen projector
@@ -30,3 +31,5 @@ sudo multiinstancelinux
 # Why does my terminal application remain stun-locked when I perform the launch command?
 - This is supposed to happen. This says that the macro didn't error out at any point and is working now.
 - Note: **Do not close the terminal application after executing the command. It needs to be open in order for the macro to work. You can minimize it if you want**
+
+You may now proceed
