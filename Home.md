@@ -7,7 +7,7 @@ Welcome to the MultiInstanceLinux wiki!
 
 # Contents
 - [Getting started]
-- [Setting the script up on Linux]
+- [Initial setup]
 - [Installation steps]
 - [Configuring the script]
 - [Reporting Bugs]
