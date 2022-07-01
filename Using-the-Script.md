@@ -32,4 +32,4 @@ sudo multiinstancelinux
 - This is supposed to happen. This says that the macro didn't error out at any point and is working now.
 - Note: **Do not close the terminal application after executing the command. It needs to be open in order for the macro to work. You can minimize it if you want**
 
-You may now proceed
+You may now proceed to the [configuration] instructions.
