@@ -23,7 +23,7 @@ sudo dnf upgrade
 - Arch-based distributions: Manjaro Linux, Arco Linux, Garuda Linux, etc.
 - RHEL-based distributions: Fedora, Fedora Silverblue, etc.
 
-# What launcher of Minecraft should I use?
+# What launcher for Minecraft should I use?
 - It is advised to use [MultiMC](https://github.com/MultiMC/Launcher) because it is much easier to setup instances and manage them.
 - It containerizes each instance into a separate directory making it much easier to manage mods, configurations, etc. between all the instances.
 
