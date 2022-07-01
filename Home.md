@@ -12,4 +12,3 @@ Welcome to the MultiInstanceLinux wiki!
 - [Usage]
 - [Configuring the script]
 - [Reporting Bugs]
-- [Supporting the project]
