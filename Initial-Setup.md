@@ -41,15 +41,15 @@ sudo dnf upgrade
 # Installing the setup dependencies
 ## pip
 - We install pip because the script is distributed through pip and hosted on https://pypi.org
-- For Debian/Debian-based distributions
+### For Debian/Debian-based distributions
 ```
 sudo apt install python-pip
 ```
-- For Arch/Arch-based distributions
+### For Arch/Arch-based distributions
 ```
 sudo pacman -S python-pip
 ```
-- For RHEL/RHEL-based distributions
+### For RHEL/RHEL-based distributions
 ```
 sudo dnf install python-pip
 ```
